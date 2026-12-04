@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en">
     <head>
         <meta charset="utf-8">
@@ -44,7 +44,7 @@
         <script src="js/labelgun.min.js"></script>
         <script src="js/labels.js"></script>
         <script src="js/leaflet.photon.js"></script>
-        <script src="data/base_efectores_mapa_v4_qgis_web_1.js"></script>
+        <script src="data/base_efectores_mapa_v4_qgis_web_1.js?v=20261204153434"></script>
         <script>
         var initialBounds = [[-34.69204871895268,-58.48338754407871],[-34.592855151204745,-58.39069355486265]];
         var map = L.map('map', {
@@ -153,7 +153,7 @@
 
         function visitadoTexto(value) {
             var normalized = String(value || '').toLowerCase();
-            return normalized === 'true' || normalized === 'si' || normalized === 'sí' || normalized === '1' ? 'Si' : 'No';
+            return normalized === 'true' || normalized === 'si' || normalized === 'sÃ­' || normalized === '1' ? 'Si' : 'No';
         }
 
         function actorIcon(actor) {
@@ -165,11 +165,11 @@
                 'Comisarias': 'fa-shield-alt',
                 'Estaciones saludables': 'fa-heartbeat',
                 'Sedes y Subsedes Comunales': 'fa-landmark',
-                'Sedes de Atención Social': 'fa-users',
-                'Ministerio Público Tutelar': 'fa-balance-scale',
+                'Sedes de AtenciÃ³n Social': 'fa-users',
+                'Ministerio PÃºblico Tutelar': 'fa-balance-scale',
                 'Centro de Cuidado Integral (CCI)': 'fa-home',
                 'CEMAR': 'fa-hand-holding-heart',
-                'Escuelas de educación especial': 'fa-school',
+                'Escuelas de educaciÃ³n especial': 'fa-school',
                 'Mas servicios en tu barrio': 'fa-map-marker-alt'
             };
             return icons[actor] || 'fa-map-marker-alt';
@@ -266,8 +266,8 @@
         map.createPane('pane_base_efectores_mapa_v4_qgis_web_1');
         map.getPane('pane_base_efectores_mapa_v4_qgis_web_1').style.zIndex = 401;
         map.getPane('pane_base_efectores_mapa_v4_qgis_web_1').style['mix-blend-mode'] = 'normal';
-        // Separa visualmente sólo los efectores que comparten dirección y coordenadas.
-        // El punto sigue representando la misma ubicación; el desplazamiento evita que
+        // Separa visualmente sÃ³lo los efectores que comparten direcciÃ³n y coordenadas.
+        // El punto sigue representando la misma ubicaciÃ³n; el desplazamiento evita que
         // los marcadores y sus etiquetas queden exactamente superpuestos.
         var sharedPointGroups = {};
         function sharedPointKey(feature) {
@@ -839,6 +839,7 @@
         </script>
     </body>
 </html>
+
 
 
 
